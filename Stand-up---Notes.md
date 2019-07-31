@@ -1,5 +1,6 @@
 ## 7/30
 * Business : Adventures' Shop (DnD/fantasy)
+ - Errant Outfitters
 * Models: what they look like, how they relate
   - Gear (what we are selling)
     * Adventure themes
