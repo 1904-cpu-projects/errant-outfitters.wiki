@@ -1,1 +1,1 @@
-Welcome to the team-nuts wiki!
+Welcome to the team-nsts wiki!
