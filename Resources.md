@@ -4,4 +4,5 @@
 
 ##
 *Sam's Miscellaneous Notes: https://docs.google.com/document/d/1qGYL7_4azdVCoPnH4rXwus7j83fJrGm5zOlA5Rq8yH0/edit?usp=sharing
+
 *Hangouts: https://hangouts.google.com/
