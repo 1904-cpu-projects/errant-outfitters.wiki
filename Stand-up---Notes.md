@@ -40,4 +40,12 @@
 * User Profile - Front End
   - display user info
   - purchase history
-
+## 8/1 6:15PM
+* Create our own Zoom room
+* Define goals:
+	- working models
+	- data base created
+	- data base seed
+	- base routes
+*Weekends goals:
+	- begin components
