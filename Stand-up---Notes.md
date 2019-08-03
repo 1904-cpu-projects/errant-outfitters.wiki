@@ -49,3 +49,36 @@
 	- base routes
 *Weekends goals:
 	- begin components
+###
+8/3
+
+### Thom's Update
+  - Testing for routes (user)
+  - uploaded this moring
+  - Jest running slow
+  	- Routes appear to be working
+  - Issues with syncAndSeed function timing out test
+
+### Schuyler's Update
+	- 4 tests created
+	- Pull request incoming
+
+### Sam's Update
+  - Updates to models, some validation added, default values added
+
+### Nick's Update
+  - Putting together front-end
+  	* wireframe divs as current placeholders
+  	* 2 flexbox divs, ability to add 3rd later
+  - redux store implemented
+  - Create and update project page
+  	* Create - anything that needs to be done
+  	* Move cards to reflect progress
+
+### Proposed next steps:
+    * reducers for store slices
+    * individual front-end components
+    	- single product view
+    	- all product view
+    * login aspect
+    * pen & paper, map association between models, without guest model
