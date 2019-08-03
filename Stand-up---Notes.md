@@ -50,7 +50,7 @@
 *Weekends goals:
 	- begin components
 ###
-8/3
+## 8/3
 
 ### Thom's Update
   - Testing for routes (user)
