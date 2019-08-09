@@ -21,12 +21,12 @@
 ## TIER 3: EXTRA FEATURES & FLAIR
 * Inventory tracking and management
 * Persistent guest cart (front-end storage)
- - Merge guest/user cart on login
+    - Merge guest/user cart on login
 * Accessibility (a11y)
- - A11y checklist
- - screen reader friendly
- - keyboard navigable
- - color-blind friendly
+     - A11y checklist
+     - screen reader friendly
+     - keyboard navigable
+     - color-blind friendly
 * Email confirmation
 * Error/loading states in UI
 * Product filters &  Pagination
@@ -42,5 +42,5 @@
 * Visual dashboard
 * Recommendation engine
 * Multi-tenecy
- - white labeling
+     - white labeling
 * Surprise us!
