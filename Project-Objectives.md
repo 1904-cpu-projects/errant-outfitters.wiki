@@ -17,3 +17,30 @@
 * Accept payment (Stripe, Paypal/Venmo/Braintreee, Bitcoin)
 * Admin page (edit products, manage users)
 * Oauth integrations
+***
+## TIER 3: EXTRA FEATURES & FLAIR
+* Inventory tracking and management
+* Persistent guest cart (front-end storage)
+ - Merge guest/user cart on login
+* Accessibility (a11y)
+ - A11y checklist
+ - screen reader friendly
+ - keyboard navigable
+ - color-blind friendly
+* Email confirmation
+* Error/loading states in UI
+* Product filters &  Pagination
+* Toast notifications for events
+* Featured products
+* Promo codes
+* Wishlists
+* Social Media Integration
+***
+## TIER 4: S TIER (y r you even here?)
+* Internalization (i18n)
+* Localization (l10n)
+* Visual dashboard
+* Recommendation engine
+* Multi-tenecy
+ - white labeling
+* Surprise us!
